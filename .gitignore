@@ -1,0 +1,8 @@
+build/
+install/
+log/
+src/rslidar_sdk/
+*.mcap
+*.db3
+__pycache__/
+.vscode/
