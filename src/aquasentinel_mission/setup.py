@@ -23,7 +23,7 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': [
+        'console_scripts': ['mavlink_monitor = aquasentinel_mission.mavlink_monitor_node:main',
         ],
     },
 )
